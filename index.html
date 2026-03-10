@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>WeatherWatch</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+
+<header>
+    <h1 class="title" >WeatherWatch</h1>
+    <p id="desc">A realtime weather forecsting dashboard</p>
+</header>
+<main>
+    <form class="weatherForm">
+        <input type="text" class="cityInput" placeholder="Enter City"/>
+        <button type="submit">Get Weather</button>
+    </form>
+        <div class="card" style="display:none"></div>
+</main>
+
+    <button id="themeToggle" aria-label="Toggle Dark Mode" style="position:absolute;top:20px; right:20px; border-radius:25px;">🌙 Dark Mode</button>
+    <script src="index.js"></script>
+
+
+</body>
+</html>

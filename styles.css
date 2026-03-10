@@ -1,0 +1,95 @@
+/* 1. THEME VARIABLES */
+:root {
+    --bg-color: hsl(0, 0%, 95%);
+    --card-gradient: linear-gradient(180deg, hsl(210, 100%, 75%), hsl(40, 100%, 75%));
+    --text-color: hsla(0, 0%, 0%, 0.75);
+    --input-bg: white;
+    --button-bg: hsl(122, 39%, 50%);
+    --button-hover: hsl(122, 39%, 40%);
+}
+
+[data-theme="dark"] {
+    --bg-color: hsl(220, 20%, 10%);
+    --card-gradient: linear-gradient(180deg, hsl(220, 30%, 20%), hsl(280, 30%, 20%));
+    --text-color: hsl(0, 0%, 90%);
+    --input-bg: hsl(220, 15%, 20%);
+    --button-bg: hsl(260, 50%, 60%);
+    --button-hover: hsl(260, 50%, 50%);
+}
+
+/* 2. CORE STYLES */
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--bg-color); /* Linked to variable */
+    color: var(--text-color);           /* Linked to variable */
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;                 /* Ensures bg covers full screen */
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.weatherForm {
+    margin: 20px;
+}
+
+.cityInput {
+    padding: 10px;
+    font-size: 2rem;
+    font-weight: bold;
+    border: 2px solid hsla(0, 0%, 20%, 0.3);
+    border-radius: 10px;
+    margin: 10px;
+    width: 300px;
+    background-color: var(--input-bg); /* Linked to variable */
+    color: var(--text-color);           /* Linked to variable */
+}
+
+button[type="submit"] {
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 2rem;
+    background-color: var(--button-bg); /* Linked to variable */
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--button-hover);
+}
+
+.card {
+    background: var(--card-gradient);  /* Linked to variable */
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 15px hsla(0, 0%, 0%, 0.3);
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* 3. TYPOGRAPHY (Values remain static) */
+h1 { font-size: 3.5rem; margin-top: 0; margin-bottom: 25px; }
+p { font-size: 1.5rem; margin: 5px 0; }
+
+.cityDisplay, .tempDisplay {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.descDisplay {
+    font-style: italic;
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+.weatherEmoji {
+    margin: 0;
+    font-size: 7.5rem;
+}
